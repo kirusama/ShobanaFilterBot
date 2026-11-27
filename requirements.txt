@@ -48,7 +48,7 @@ ujson
 wget
 werkzeug>=2.0
 wheel
-yt-dlp
+yt-dlp==2026.11.23
 youtube-dl
 youtube-search
 youtube-search-python>=1.4.6
