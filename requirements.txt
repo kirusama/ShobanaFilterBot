@@ -14,7 +14,7 @@ charset-normalizer==3.5.3
 cinemagoer @ git+https://github.com/Joelkb/cinemagoer@aca62692b6f0ca7ed9c70871bafd8b558c6ba6ec
 click==8.1.8
 colorama==0.4.6
-countryinfo==1.1.0
+countryinfo==0.1.2
 DateTime==6.0
 dnspython==2.9.2
 ffmpeg==1.4
